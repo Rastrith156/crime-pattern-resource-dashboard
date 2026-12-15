@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-ink-950 text-slate-200 font-sans antialiased; }
+select, input { @apply bg-ink-900 border border-ink-600 rounded-lg px-3 py-2 text-sm text-slate-100 outline-none focus:border-brand focus:ring-1 focus:ring-brand; }
+:focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+.leaflet-container { background: #0a1020; font-family: inherit; }
+.recharts-tooltip-wrapper { outline: none; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

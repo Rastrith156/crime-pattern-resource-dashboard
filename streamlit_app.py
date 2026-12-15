@@ -1,0 +1,410 @@
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pandas as pd
+import streamlit as st
+
+ROOT = Path(__file__).resolve().parent
+BACKEND = ROOT / "backend"
+sys.path.insert(0, str(BACKEND))
+
+import data_processor as dp  # noqa: E402
+from priority_score import DEFAULT_WEIGHTS, compute_priority, normalise_weights  # noqa: E402
+
+
+STATE_CENTERS = {
+    "Andaman and Nicobar Islands": (11.7401, 92.6586),
+    "Andhra Pradesh": (15.9129, 79.7400),
+    "Arunachal Pradesh": (28.2180, 94.7278),
+    "Assam": (26.2006, 92.9376),
+    "Bihar": (25.0961, 85.3131),
+    "Chandigarh": (30.7333, 76.7794),
+    "Chhattisgarh": (21.2787, 81.8661),
+    "Dadra and Nagar Haveli": (20.1809, 73.0169),
+    "Daman and Diu": (20.4283, 72.8397),
+    "Delhi": (28.7041, 77.1025),
+    "Goa": (15.2993, 74.1240),
+    "Gujarat": (22.2587, 71.1924),
+    "Haryana": (29.0588, 76.0856),
+    "Himachal Pradesh": (31.1048, 77.1733),
+    "Jammu and Kashmir": (33.7782, 76.5762),
+    "Jharkhand": (23.6102, 85.2799),
+    "Karnataka": (15.3173, 75.7139),
+    "Kerala": (10.8505, 76.2711),
+    "Ladakh": (34.1526, 77.5770),
+    "Lakshadweep": (10.5667, 72.6417),
+    "Madhya Pradesh": (22.9734, 78.6569),
+    "Maharashtra": (19.7515, 75.7139),
+    "Manipur": (24.6637, 93.9063),
+    "Meghalaya": (25.4670, 91.3662),
+    "Mizoram": (23.1645, 92.9376),
+    "Nagaland": (26.1584, 94.5624),
+    "Odisha": (20.9517, 85.0985),
+    "Puducherry": (11.9416, 79.8083),
+    "Punjab": (31.1471, 75.3412),
+    "Rajasthan": (27.0238, 74.2179),
+    "Sikkim": (27.533, 88.5122),
+    "Tamil Nadu": (11.1271, 78.6569),
+    "Telangana": (18.1124, 79.0193),
+    "Tripura": (23.9408, 91.9882),
+    "Uttar Pradesh": (26.8467, 80.9462),
+    "Uttarakhand": (30.0668, 79.0193),
+    "West Bengal": (22.9868, 87.855),
+}
+
+def load_default_dataset() -> dp.Dataset:
+    return dp.load_default()
+
+
+def get_dataset() -> dp.Dataset:
+    if "dataset" not in st.session_state:
+        st.session_state.dataset = load_default_dataset()
+    return st.session_state.dataset
+
+
+def number(value: object, decimals: int = 0) -> str:
+    if value is None or pd.isna(value):
+        return "—"
+    return f"{float(value):,.{decimals}f}"
+
+
+def show_priority_disclaimer() -> None:
+    st.info(
+        "Resource-priority scores are analytical planning indicators based on "
+        "provisional weights, not validated predictions or individual risk assessments."
+    )
+
+
+def priority(dataset: dp.Dataset, year: int, weights: dict | None = None) -> pd.DataFrame:
+    return compute_priority(dataset.state_year(), dataset.crime, year, weights)
+
+
+def upload_datasets(dataset: dp.Dataset, crime_file, population_file) -> dp.Dataset:
+    crime, population, notes = dataset.crime, dataset.pop, dataset.notes
+    label, synthetic = dataset.label, dataset.synthetic
+
+    if crime_file is not None:
+        if len(crime_file.getvalue()) > 20 * 1024 * 1024:
+            raise dp.DataError("Crime CSV exceeds the 20 MB upload limit.")
+        raw = dp.read_csv_bytes(crime_file.getvalue())
+        crime, uploaded_population, notes = dp.parse_crime(raw)
+        if uploaded_population is not None:
+            population = uploaded_population
+        elif population is not None and not set(crime["state"]) & set(population["state"]):
+            population = None
+        label, synthetic = f"Uploaded: {crime_file.name}", False
+
+    if population_file is not None:
+        if len(population_file.getvalue()) > 20 * 1024 * 1024:
+            raise dp.DataError("Population CSV exceeds the 20 MB upload limit.")
+        population = dp.parse_population(dp.read_csv_bytes(population_file.getvalue()))
+
+    if crime_file is None and population_file is None:
+        raise dp.DataError("Choose at least one CSV file to upload.")
+
+    return dp.Dataset(crime, population, label, synthetic, notes)
+
+
+def render_sidebar(dataset: dp.Dataset) -> tuple[str, int, str | None, str | None]:
+    st.sidebar.title("Crime & Public Safety")
+    st.sidebar.caption(dataset.label)
+    if dataset.synthetic:
+        st.sidebar.warning("Synthetic demo data — not NCRB data.")
+
+    page = st.sidebar.radio(
+        "Dashboard",
+        ["Overview", "Crime Trends", "Crime Categories", "State Analysis", "State Map", "Resource Priority", "About"],
+    )
+    st.sidebar.divider()
+    st.sidebar.subheader("Filters")
+    year = st.sidebar.selectbox("Year", dataset.years, index=len(dataset.years) - 1)
+    state = st.sidebar.selectbox("State / UT", ["All states", *dataset.states])
+    category = st.sidebar.selectbox("Crime category", ["All categories", *dataset.categories])
+    selected_state = None if state == "All states" else state
+    selected_category = None if category == "All categories" else category
+
+    st.sidebar.divider()
+    with st.sidebar.expander("Upload CSV data"):
+        st.caption("Upload a crime CSV, population CSV, or both. Files are held in this session.")
+        with st.form("dataset_upload", clear_on_submit=True):
+            crime_file = st.file_uploader("Crime data", type=["csv"], key="crime_upload")
+            population_file = st.file_uploader("Population data", type=["csv"], key="population_upload")
+            submitted = st.form_submit_button("Load dataset", width="stretch")
+        if submitted:
+            try:
+                st.session_state.dataset = upload_datasets(dataset, crime_file, population_file)
+                st.sidebar.success("Dataset loaded.")
+                st.rerun()
+            except dp.DataError as exc:
+                st.sidebar.error(str(exc))
+            except (OSError, UnicodeError, pd.errors.ParserError) as exc:
+                st.sidebar.error(f"Could not load the CSV: {exc}")
+
+    return page, year, selected_state, selected_category
+
+
+def render_overview(dataset: dp.Dataset, year: int, state: str | None, category: str | None) -> None:
+    st.title("Crime Dashboard")
+    st.caption("State-level analysis of registered crime and public-safety resource indicators.")
+    filtered = dataset.state_year(category)
+    current = filtered[filtered["year"] == year]
+    if state:
+        current = current[current["state"] == state]
+    total_cases = current["cases"].sum()
+    has_population = current["population"].notna()
+    population_total = current.loc[has_population, "population"].sum()
+    cases_with_population = current.loc[has_population, "cases"].sum()
+    avg_rate = dp.safe_rate(pd.Series([cases_with_population]), pd.Series([population_total])).iloc[0]
+
+    rates = filtered[(filtered["year"] == year) & filtered["rate"].notna()]
+    top_rate = rates.sort_values("rate", ascending=False).head(1)
+    ranking = priority(dataset, year)
+    top_priority = ranking.dropna(subset=["priority_score"]).head(1)
+
+    kpis = st.columns(4)
+    kpis[0].metric("Registered cases", number(total_cases))
+    kpis[1].metric("Pooled rate / lakh", number(avg_rate, 1))
+    kpis[2].metric(
+        "Highest crime rate",
+        top_rate.iloc[0]["state"] if not top_rate.empty else "—",
+        f"{number(top_rate.iloc[0]['rate'], 1)} per lakh" if not top_rate.empty else None,
+    )
+    kpis[3].metric(
+        "Highest priority",
+        top_priority.iloc[0]["state"] if not top_priority.empty else "—",
+        f"Score {number(top_priority.iloc[0]['priority_score'], 1)}" if not top_priority.empty else None,
+    )
+
+    if dataset.synthetic:
+        st.warning("All displayed figures use synthetic demonstration data. They are not official crime statistics.")
+
+    left, right = st.columns([1.5, 1])
+    with left:
+        st.subheader("Crime trend")
+        series = filtered if not state else filtered[filtered["state"] == state]
+        trend = series.groupby("year", as_index=False)["cases"].sum().set_index("year")
+        st.line_chart(trend, y="cases", y_label="Registered cases")
+    with right:
+        st.subheader(f"Category distribution · {year}")
+        crime_year = dataset.crime[dataset.crime["year"] == year]
+        if state:
+            crime_year = crime_year[crime_year["state"] == state]
+        if category:
+            crime_year = crime_year[crime_year["category"] == category]
+        categories = crime_year.groupby("category")["cases"].sum().sort_values(ascending=False)
+        if categories.empty:
+            st.info("No category data for this selection.")
+        else:
+            st.bar_chart(categories, horizontal=True)
+
+    st.subheader("Priority ranking")
+    show_priority_disclaimer()
+    ranking_view = ranking[["rank", "state", "priority_score", "priority_level"]].copy()
+    st.dataframe(ranking_view, hide_index=True, width="stretch")
+
+
+def render_trends(dataset: dp.Dataset, category: str | None) -> None:
+    st.title("Crime Trends")
+    metric = st.radio("Metric", ["Registered cases", "Rate per lakh"], horizontal=True)
+    if metric == "Rate per lakh" and not dataset.has_population:
+        st.warning("Rate charts need population data.")
+        return
+    selected_states = st.multiselect("Compare states (leave empty for national total)", dataset.states)
+    sy = dataset.state_year(category)
+    column = "cases" if metric == "Registered cases" else "rate"
+    if selected_states:
+        chart = sy[sy["state"].isin(selected_states)].pivot(index="year", columns="state", values=column)
+    else:
+        if metric == "Registered cases":
+            chart = sy.groupby("year")["cases"].sum().to_frame("India (all states)")
+        else:
+            with_population = sy[sy["population"].notna()]
+            cases = with_population.groupby("year")["cases"].sum()
+            population = with_population.groupby("year")["population"].sum()
+            chart = (cases / population * dp.LAKH).to_frame("India (pooled rate)")
+    st.line_chart(chart, y_label=metric)
+    if selected_states:
+        for state_name in selected_states:
+            section = sy[sy["state"] == state_name].set_index("year")[column]
+            first, last = section.iloc[0], section.iloc[-1]
+            change = None if first == 0 else (last - first) / first * 100
+            st.caption(
+                f"{state_name}: {number(first, 1)} ({dataset.years[0]}) → "
+                f"{number(last, 1)} ({dataset.years[-1]}); change {number(change, 1)}%."
+            )
+
+
+def render_categories(dataset: dp.Dataset, year: int, state: str | None) -> None:
+    st.title("Crime Categories")
+    crime = dataset.crime[dataset.crime["year"] == year]
+    if state:
+        crime = crime[crime["state"] == state]
+    totals = crime.groupby("category", as_index=False)["cases"].sum().sort_values("cases", ascending=False)
+    left, right = st.columns(2)
+    with left:
+        st.subheader(f"Category totals · {year}")
+        if not totals.empty:
+            st.bar_chart(totals.set_index("category")["cases"], horizontal=True)
+        else:
+            st.info("No category data for this selection.")
+    with right:
+        st.subheader("Category trend")
+        history = dataset.crime
+        if state:
+            history = history[history["state"] == state]
+        chart = history.pivot_table(index="year", columns="category", values="cases", aggfunc="sum").fillna(0)
+        st.line_chart(chart)
+    st.dataframe(totals, hide_index=True, width="stretch")
+
+
+def render_state(dataset: dp.Dataset, year: int, state: str | None) -> None:
+    st.title("State Analysis")
+    selected = state or dataset.states[0]
+    st.caption(f"Detailed view for {selected}. Change the state using the sidebar filter.")
+    sy = dataset.state_year()
+    row = sy[(sy["state"] == selected) & (sy["year"] == year)]
+    if row.empty:
+        st.info("No data for this state and year.")
+        return
+    row = row.iloc[0]
+    state_priority = priority(dataset, year)
+    state_priority = state_priority[state_priority["state"] == selected]
+    columns = st.columns(4)
+    columns[0].metric("Registered cases", number(row["cases"]))
+    columns[1].metric("Population", number(row["population"]))
+    columns[2].metric("Crime rate / lakh", number(row["rate"], 1))
+    columns[3].metric(
+        "Priority score",
+        number(state_priority.iloc[0]["priority_score"], 1) if not state_priority.empty else "—",
+        state_priority.iloc[0]["priority_level"] if not state_priority.empty else None,
+    )
+    left, right = st.columns(2)
+    with left:
+        st.subheader("Registered crime over time")
+        history = sy[sy["state"] == selected].set_index("year")
+        st.line_chart(history, y="cases")
+    with right:
+        st.subheader(f"Category distribution · {year}")
+        categories = dataset.crime[
+            (dataset.crime["state"] == selected) & (dataset.crime["year"] == year)
+        ].groupby("category")["cases"].sum().sort_values(ascending=False)
+        st.bar_chart(categories, horizontal=True)
+    if not state_priority.empty:
+        r = state_priority.iloc[0]
+        st.subheader("Priority score breakdown")
+        show_priority_disclaimer()
+        details = pd.DataFrame(
+            [
+                {"Component": "Trend", "Raw value": r["trend_pct"], "Score / 100": r["trend_score"],
+                 "Weight": r["w_trend"], "Points": r["trend_contribution"]},
+                {"Component": "Severity", "Raw value": r["severity_index"], "Score / 100": r["severity_score"],
+                 "Weight": r["w_severity"], "Points": r["severity_contribution"]},
+                {"Component": "Rate", "Raw value": r["crime_rate"], "Score / 100": r["rate_score"],
+                 "Weight": r["w_rate"], "Points": r["rate_contribution"]},
+            ]
+        )
+        st.dataframe(details, hide_index=True, width="stretch")
+        st.caption(f"Missing data: {r['data_notes'] or 'none'}")
+
+
+def render_map(dataset: dp.Dataset, year: int) -> None:
+    st.title("State Map")
+    st.caption("Markers show approximate state/UT centers, not administrative boundaries.")
+    if not STATE_CENTERS:
+        st.info("No map coordinates are available.")
+        return
+    data = dataset.state_year()
+    data = data[(data["year"] == year) & data["state"].isin(STATE_CENTERS)].copy()
+    data["latitude"] = data["state"].map(lambda name: STATE_CENTERS[name][0])
+    data["longitude"] = data["state"].map(lambda name: STATE_CENTERS[name][1])
+    if data.empty:
+        st.info("No mapped data for this year.")
+        return
+    st.map(data, latitude="latitude", longitude="longitude", size=35, color="#ef4444")
+    st.dataframe(
+        data[["state", "cases", "population", "rate"]].sort_values("rate", ascending=False),
+        hide_index=True,
+        width="stretch",
+    )
+
+
+def render_priority(dataset: dp.Dataset, year: int) -> None:
+    st.title("Resource Priority")
+    st.caption("Adjust component weights to explore their effect on the state ranking.")
+    show_priority_disclaimer()
+    cols = st.columns(3)
+    weights = {
+        "trend": cols[0].slider("Trend weight", 0.0, 1.0, DEFAULT_WEIGHTS["trend"], 0.05),
+        "severity": cols[1].slider("Severity weight", 0.0, 1.0, DEFAULT_WEIGHTS["severity"], 0.05),
+        "rate": cols[2].slider("Rate weight", 0.0, 1.0, DEFAULT_WEIGHTS["rate"], 0.05),
+    }
+    if sum(weights.values()) == 0:
+        st.error("At least one component weight must be greater than zero.")
+        return
+    normalized = normalise_weights(weights)
+    st.caption("Normalized weights: " + " · ".join(f"{key.title()} {value:.0%}" for key, value in normalized.items()))
+    ranking = priority(dataset, year, normalized)
+    st.bar_chart(ranking.set_index("state")["priority_score"].dropna().head(15), horizontal=True)
+    st.dataframe(ranking, hide_index=True, width="stretch")
+
+
+def render_about(dataset: dp.Dataset) -> None:
+    st.title("About this dashboard")
+    st.markdown(
+        """
+        State-level descriptive analysis of registered crime and a transparent,
+        configurable resource-priority indicator. This dashboard does **not**
+        predict crime, profile individuals, or recommend enforcement actions.
+
+        **Data:** uploaded datasets or the included synthetic demonstration data.
+        Synthetic figures are not NCRB data and must not be presented as official statistics.
+
+        **CSV formats:** crime data can use long columns (`state,year,category,cases`)
+        or wide category columns. Population data uses `state,population`, optionally
+        with `year`. Invalid rows are removed during cleaning.
+        """
+    )
+    st.subheader("Dataset information")
+    st.json(dataset.meta())
+    st.subheader("Priority score")
+    st.latex(r"\mathrm{Score}=w_t\cdot\mathrm{Trend}+w_s\cdot\mathrm{Severity}+w_r\cdot\mathrm{Rate}")
+    st.write(
+        "Each component is min-max scaled across states. Missing components are omitted "
+        "and the remaining weights are renormalized. Severity weights are provisional."
+    )
+    st.subheader("Data quality notes")
+    if dataset.notes:
+        for note in dataset.notes:
+            st.write(f"- {note}")
+    else:
+        st.write("No data quality notes.")
+
+
+def main() -> None:
+    st.set_page_config(page_title="Crime & Public-Safety Dashboard", page_icon="📊", layout="wide")
+    st.title("Crime Pattern & Public-Safety Resource Dashboard")
+    try:
+        dataset = get_dataset()
+        page, year, state, category = render_sidebar(dataset)
+        if page == "Overview":
+            render_overview(dataset, year, state, category)
+        elif page == "Crime Trends":
+            render_trends(dataset, category)
+        elif page == "Crime Categories":
+            render_categories(dataset, year, state)
+        elif page == "State Analysis":
+            render_state(dataset, year, state)
+        elif page == "State Map":
+            render_map(dataset, year)
+        elif page == "Resource Priority":
+            render_priority(dataset, year)
+        else:
+            render_about(dataset)
+    except dp.DataError as exc:
+        st.error(f"Could not load the dataset: {exc}")
+
+
+if __name__ == "__main__":
+    main()

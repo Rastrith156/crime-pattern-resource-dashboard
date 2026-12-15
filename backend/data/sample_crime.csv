@@ -1,0 +1,1345 @@
+state,year,category,cases
+Uttar Pradesh,2017,Murder,6061
+Uttar Pradesh,2017,Rape,11339
+Uttar Pradesh,2017,Kidnapping,11023
+Uttar Pradesh,2017,Theft,141742
+Uttar Pradesh,2017,Robbery,7528
+Uttar Pradesh,2017,Burglary,28172
+Uttar Pradesh,2017,Cybercrime,7366
+Uttar Pradesh,2018,Murder,4718
+Uttar Pradesh,2018,Rape,11124
+Uttar Pradesh,2018,Kidnapping,16434
+Uttar Pradesh,2018,Theft,172317
+Uttar Pradesh,2018,Robbery,8659
+Uttar Pradesh,2018,Burglary,31374
+Uttar Pradesh,2018,Cybercrime,8212
+Uttar Pradesh,2019,Murder,5611
+Uttar Pradesh,2019,Rape,8360
+Uttar Pradesh,2019,Kidnapping,16520
+Uttar Pradesh,2019,Theft,167676
+Uttar Pradesh,2019,Robbery,7042
+Uttar Pradesh,2019,Burglary,26149
+Uttar Pradesh,2019,Cybercrime,14196
+Uttar Pradesh,2020,Murder,5137
+Uttar Pradesh,2020,Rape,8964
+Uttar Pradesh,2020,Kidnapping,13600
+Uttar Pradesh,2020,Theft,181174
+Uttar Pradesh,2020,Robbery,7573
+Uttar Pradesh,2020,Burglary,30506
+Uttar Pradesh,2020,Cybercrime,15947
+Uttar Pradesh,2021,Murder,7177
+Uttar Pradesh,2021,Rape,8904
+Uttar Pradesh,2021,Kidnapping,13146
+Uttar Pradesh,2021,Theft,146590
+Uttar Pradesh,2021,Robbery,7785
+Uttar Pradesh,2021,Burglary,33632
+Uttar Pradesh,2021,Cybercrime,18590
+Uttar Pradesh,2022,Murder,4544
+Uttar Pradesh,2022,Rape,8281
+Uttar Pradesh,2022,Kidnapping,15497
+Uttar Pradesh,2022,Theft,183330
+Uttar Pradesh,2022,Robbery,7625
+Uttar Pradesh,2022,Burglary,25442
+Uttar Pradesh,2022,Cybercrime,24770
+Maharashtra,2017,Murder,3190
+Maharashtra,2017,Rape,5264
+Maharashtra,2017,Kidnapping,8453
+Maharashtra,2017,Theft,89982
+Maharashtra,2017,Robbery,3987
+Maharashtra,2017,Burglary,16786
+Maharashtra,2017,Cybercrime,3068
+Maharashtra,2018,Murder,2778
+Maharashtra,2018,Rape,4938
+Maharashtra,2018,Kidnapping,7222
+Maharashtra,2018,Theft,88985
+Maharashtra,2018,Robbery,4973
+Maharashtra,2018,Burglary,13961
+Maharashtra,2018,Cybercrime,5584
+Maharashtra,2019,Murder,2357
+Maharashtra,2019,Rape,5247
+Maharashtra,2019,Kidnapping,8480
+Maharashtra,2019,Theft,105419
+Maharashtra,2019,Robbery,4603
+Maharashtra,2019,Burglary,18642
+Maharashtra,2019,Cybercrime,5797
+Maharashtra,2020,Murder,2947
+Maharashtra,2020,Rape,6532
+Maharashtra,2020,Kidnapping,8372
+Maharashtra,2020,Theft,83007
+Maharashtra,2020,Robbery,3634
+Maharashtra,2020,Burglary,15011
+Maharashtra,2020,Cybercrime,8326
+Maharashtra,2021,Murder,3360
+Maharashtra,2021,Rape,6632
+Maharashtra,2021,Kidnapping,8413
+Maharashtra,2021,Theft,107161
+Maharashtra,2021,Robbery,4926
+Maharashtra,2021,Burglary,17125
+Maharashtra,2021,Cybercrime,10469
+Maharashtra,2022,Murder,3100
+Maharashtra,2022,Rape,5895
+Maharashtra,2022,Kidnapping,8818
+Maharashtra,2022,Theft,91053
+Maharashtra,2022,Robbery,5023
+Maharashtra,2022,Burglary,17406
+Maharashtra,2022,Cybercrime,12389
+Bihar,2017,Murder,3375
+Bihar,2017,Rape,5472
+Bihar,2017,Kidnapping,7817
+Bihar,2017,Theft,96027
+Bihar,2017,Robbery,3234
+Bihar,2017,Burglary,13409
+Bihar,2017,Cybercrime,3415
+Bihar,2018,Murder,2762
+Bihar,2018,Rape,6193
+Bihar,2018,Kidnapping,7638
+Bihar,2018,Theft,96443
+Bihar,2018,Robbery,5316
+Bihar,2018,Burglary,16587
+Bihar,2018,Cybercrime,5885
+Bihar,2019,Murder,2929
+Bihar,2019,Rape,5940
+Bihar,2019,Kidnapping,7969
+Bihar,2019,Theft,101892
+Bihar,2019,Robbery,5212
+Bihar,2019,Burglary,14183
+Bihar,2019,Cybercrime,7114
+Bihar,2020,Murder,3667
+Bihar,2020,Rape,5886
+Bihar,2020,Kidnapping,7770
+Bihar,2020,Theft,113827
+Bihar,2020,Robbery,4457
+Bihar,2020,Burglary,19989
+Bihar,2020,Cybercrime,8459
+Bihar,2021,Murder,4726
+Bihar,2021,Rape,6520
+Bihar,2021,Kidnapping,8694
+Bihar,2021,Theft,121491
+Bihar,2021,Robbery,5239
+Bihar,2021,Burglary,24859
+Bihar,2021,Cybercrime,12089
+Bihar,2022,Murder,4119
+Bihar,2022,Rape,8840
+Bihar,2022,Kidnapping,8908
+Bihar,2022,Theft,112852
+Bihar,2022,Robbery,4633
+Bihar,2022,Burglary,20085
+Bihar,2022,Cybercrime,10974
+West Bengal,2017,Murder,2303
+West Bengal,2017,Rape,4483
+West Bengal,2017,Kidnapping,8208
+West Bengal,2017,Theft,103605
+West Bengal,2017,Robbery,5283
+West Bengal,2017,Burglary,24249
+West Bengal,2017,Cybercrime,4167
+West Bengal,2018,Murder,2533
+West Bengal,2018,Rape,3880
+West Bengal,2018,Kidnapping,8342
+West Bengal,2018,Theft,82756
+West Bengal,2018,Robbery,3765
+West Bengal,2018,Burglary,14621
+West Bengal,2018,Cybercrime,4850
+West Bengal,2019,Murder,3528
+West Bengal,2019,Rape,5597
+West Bengal,2019,Kidnapping,8007
+West Bengal,2019,Theft,81898
+West Bengal,2019,Robbery,3189
+West Bengal,2019,Burglary,15246
+West Bengal,2019,Cybercrime,6216
+West Bengal,2020,Murder,4011
+West Bengal,2020,Rape,5704
+West Bengal,2020,Kidnapping,9723
+West Bengal,2020,Theft,90822
+West Bengal,2020,Robbery,3512
+West Bengal,2020,Burglary,14519
+West Bengal,2020,Cybercrime,7109
+West Bengal,2021,Murder,4332
+West Bengal,2021,Rape,5060
+West Bengal,2021,Kidnapping,9736
+West Bengal,2021,Theft,87474
+West Bengal,2021,Robbery,4936
+West Bengal,2021,Burglary,18191
+West Bengal,2021,Cybercrime,9794
+West Bengal,2022,Murder,3201
+West Bengal,2022,Rape,5309
+West Bengal,2022,Kidnapping,9393
+West Bengal,2022,Theft,95728
+West Bengal,2022,Robbery,3655
+West Bengal,2022,Burglary,14505
+West Bengal,2022,Cybercrime,13017
+Madhya Pradesh,2017,Murder,3430
+Madhya Pradesh,2017,Rape,6627
+Madhya Pradesh,2017,Kidnapping,11584
+Madhya Pradesh,2017,Theft,114819
+Madhya Pradesh,2017,Robbery,4477
+Madhya Pradesh,2017,Burglary,22484
+Madhya Pradesh,2017,Cybercrime,5078
+Madhya Pradesh,2018,Murder,4567
+Madhya Pradesh,2018,Rape,6778
+Madhya Pradesh,2018,Kidnapping,8232
+Madhya Pradesh,2018,Theft,93992
+Madhya Pradesh,2018,Robbery,6336
+Madhya Pradesh,2018,Burglary,25621
+Madhya Pradesh,2018,Cybercrime,5863
+Madhya Pradesh,2019,Murder,3557
+Madhya Pradesh,2019,Rape,8529
+Madhya Pradesh,2019,Kidnapping,8703
+Madhya Pradesh,2019,Theft,104817
+Madhya Pradesh,2019,Robbery,5658
+Madhya Pradesh,2019,Burglary,19368
+Madhya Pradesh,2019,Cybercrime,7614
+Madhya Pradesh,2020,Murder,3818
+Madhya Pradesh,2020,Rape,7485
+Madhya Pradesh,2020,Kidnapping,13181
+Madhya Pradesh,2020,Theft,126216
+Madhya Pradesh,2020,Robbery,5877
+Madhya Pradesh,2020,Burglary,15694
+Madhya Pradesh,2020,Cybercrime,9569
+Madhya Pradesh,2021,Murder,3582
+Madhya Pradesh,2021,Rape,6156
+Madhya Pradesh,2021,Kidnapping,9718
+Madhya Pradesh,2021,Theft,123011
+Madhya Pradesh,2021,Robbery,6359
+Madhya Pradesh,2021,Burglary,18171
+Madhya Pradesh,2021,Cybercrime,12249
+Madhya Pradesh,2022,Murder,3926
+Madhya Pradesh,2022,Rape,7308
+Madhya Pradesh,2022,Kidnapping,13384
+Madhya Pradesh,2022,Theft,145634
+Madhya Pradesh,2022,Robbery,7036
+Madhya Pradesh,2022,Burglary,22502
+Madhya Pradesh,2022,Cybercrime,13895
+Tamil Nadu,2017,Murder,1582
+Tamil Nadu,2017,Rape,2381
+Tamil Nadu,2017,Kidnapping,4259
+Tamil Nadu,2017,Theft,50726
+Tamil Nadu,2017,Robbery,3065
+Tamil Nadu,2017,Burglary,11136
+Tamil Nadu,2017,Cybercrime,1848
+Tamil Nadu,2018,Murder,1538
+Tamil Nadu,2018,Rape,2344
+Tamil Nadu,2018,Kidnapping,4007
+Tamil Nadu,2018,Theft,53557
+Tamil Nadu,2018,Robbery,2623
+Tamil Nadu,2018,Burglary,7850
+Tamil Nadu,2018,Cybercrime,2409
+Tamil Nadu,2019,Murder,1212
+Tamil Nadu,2019,Rape,2968
+Tamil Nadu,2019,Kidnapping,3890
+Tamil Nadu,2019,Theft,49165
+Tamil Nadu,2019,Robbery,2000
+Tamil Nadu,2019,Burglary,8997
+Tamil Nadu,2019,Cybercrime,2583
+Tamil Nadu,2020,Murder,1399
+Tamil Nadu,2020,Rape,4362
+Tamil Nadu,2020,Kidnapping,3919
+Tamil Nadu,2020,Theft,47053
+Tamil Nadu,2020,Robbery,3131
+Tamil Nadu,2020,Burglary,14702
+Tamil Nadu,2020,Cybercrime,3567
+Tamil Nadu,2021,Murder,1719
+Tamil Nadu,2021,Rape,3477
+Tamil Nadu,2021,Kidnapping,6421
+Tamil Nadu,2021,Theft,49848
+Tamil Nadu,2021,Robbery,2388
+Tamil Nadu,2021,Burglary,11134
+Tamil Nadu,2021,Cybercrime,5742
+Tamil Nadu,2022,Murder,1789
+Tamil Nadu,2022,Rape,3373
+Tamil Nadu,2022,Kidnapping,4201
+Tamil Nadu,2022,Theft,58118
+Tamil Nadu,2022,Robbery,2480
+Tamil Nadu,2022,Burglary,10691
+Tamil Nadu,2022,Cybercrime,6261
+Rajasthan,2017,Murder,2049
+Rajasthan,2017,Rape,3836
+Rajasthan,2017,Kidnapping,5502
+Rajasthan,2017,Theft,63684
+Rajasthan,2017,Robbery,2449
+Rajasthan,2017,Burglary,11448
+Rajasthan,2017,Cybercrime,2690
+Rajasthan,2018,Murder,2940
+Rajasthan,2018,Rape,4945
+Rajasthan,2018,Kidnapping,6207
+Rajasthan,2018,Theft,60955
+Rajasthan,2018,Robbery,2479
+Rajasthan,2018,Burglary,14009
+Rajasthan,2018,Cybercrime,3591
+Rajasthan,2019,Murder,2478
+Rajasthan,2019,Rape,3226
+Rajasthan,2019,Kidnapping,7226
+Rajasthan,2019,Theft,78527
+Rajasthan,2019,Robbery,2661
+Rajasthan,2019,Burglary,11716
+Rajasthan,2019,Cybercrime,4544
+Rajasthan,2020,Murder,2494
+Rajasthan,2020,Rape,4306
+Rajasthan,2020,Kidnapping,6644
+Rajasthan,2020,Theft,75804
+Rajasthan,2020,Robbery,3452
+Rajasthan,2020,Burglary,16829
+Rajasthan,2020,Cybercrime,3759
+Rajasthan,2021,Murder,2563
+Rajasthan,2021,Rape,4958
+Rajasthan,2021,Kidnapping,7571
+Rajasthan,2021,Theft,79905
+Rajasthan,2021,Robbery,2782
+Rajasthan,2021,Burglary,15214
+Rajasthan,2021,Cybercrime,9056
+Rajasthan,2022,Murder,2264
+Rajasthan,2022,Rape,5898
+Rajasthan,2022,Kidnapping,7399
+Rajasthan,2022,Theft,89847
+Rajasthan,2022,Robbery,3318
+Rajasthan,2022,Burglary,14784
+Rajasthan,2022,Cybercrime,10745
+Karnataka,2017,Murder,2239
+Karnataka,2017,Rape,3645
+Karnataka,2017,Kidnapping,6649
+Karnataka,2017,Theft,63781
+Karnataka,2017,Robbery,2898
+Karnataka,2017,Burglary,9792
+Karnataka,2017,Cybercrime,2585
+Karnataka,2018,Murder,1863
+Karnataka,2018,Rape,4364
+Karnataka,2018,Kidnapping,4728
+Karnataka,2018,Theft,74026
+Karnataka,2018,Robbery,2742
+Karnataka,2018,Burglary,13452
+Karnataka,2018,Cybercrime,3623
+Karnataka,2019,Murder,2997
+Karnataka,2019,Rape,4627
+Karnataka,2019,Kidnapping,4913
+Karnataka,2019,Theft,71842
+Karnataka,2019,Robbery,2609
+Karnataka,2019,Burglary,11510
+Karnataka,2019,Cybercrime,5137
+Karnataka,2020,Murder,2766
+Karnataka,2020,Rape,4116
+Karnataka,2020,Kidnapping,5890
+Karnataka,2020,Theft,80390
+Karnataka,2020,Robbery,2857
+Karnataka,2020,Burglary,12400
+Karnataka,2020,Cybercrime,5429
+Karnataka,2021,Murder,3296
+Karnataka,2021,Rape,5521
+Karnataka,2021,Kidnapping,5360
+Karnataka,2021,Theft,92304
+Karnataka,2021,Robbery,3820
+Karnataka,2021,Burglary,16086
+Karnataka,2021,Cybercrime,8351
+Karnataka,2022,Murder,2242
+Karnataka,2022,Rape,5084
+Karnataka,2022,Kidnapping,9105
+Karnataka,2022,Theft,76681
+Karnataka,2022,Robbery,5199
+Karnataka,2022,Burglary,17612
+Karnataka,2022,Cybercrime,9413
+Gujarat,2017,Murder,1296
+Gujarat,2017,Rape,2079
+Gujarat,2017,Kidnapping,3119
+Gujarat,2017,Theft,36580
+Gujarat,2017,Robbery,1323
+Gujarat,2017,Burglary,5890
+Gujarat,2017,Cybercrime,1471
+Gujarat,2018,Murder,1246
+Gujarat,2018,Rape,2484
+Gujarat,2018,Kidnapping,2736
+Gujarat,2018,Theft,36721
+Gujarat,2018,Robbery,2003
+Gujarat,2018,Burglary,5737
+Gujarat,2018,Cybercrime,1683
+Gujarat,2019,Murder,1291
+Gujarat,2019,Rape,2585
+Gujarat,2019,Kidnapping,3422
+Gujarat,2019,Theft,48647
+Gujarat,2019,Robbery,1942
+Gujarat,2019,Burglary,7752
+Gujarat,2019,Cybercrime,2618
+Gujarat,2020,Murder,1892
+Gujarat,2020,Rape,2352
+Gujarat,2020,Kidnapping,2694
+Gujarat,2020,Theft,54003
+Gujarat,2020,Robbery,1699
+Gujarat,2020,Burglary,7396
+Gujarat,2020,Cybercrime,3709
+Gujarat,2021,Murder,1118
+Gujarat,2021,Rape,2142
+Gujarat,2021,Kidnapping,3048
+Gujarat,2021,Theft,40142
+Gujarat,2021,Robbery,2070
+Gujarat,2021,Burglary,8386
+Gujarat,2021,Cybercrime,4018
+Gujarat,2022,Murder,1225
+Gujarat,2022,Rape,1946
+Gujarat,2022,Kidnapping,4162
+Gujarat,2022,Theft,44877
+Gujarat,2022,Robbery,2212
+Gujarat,2022,Burglary,9174
+Gujarat,2022,Cybercrime,4979
+Andhra Pradesh,2017,Murder,1783
+Andhra Pradesh,2017,Rape,2694
+Andhra Pradesh,2017,Kidnapping,4372
+Andhra Pradesh,2017,Theft,53971
+Andhra Pradesh,2017,Robbery,2540
+Andhra Pradesh,2017,Burglary,8468
+Andhra Pradesh,2017,Cybercrime,2428
+Andhra Pradesh,2018,Murder,1648
+Andhra Pradesh,2018,Rape,3064
+Andhra Pradesh,2018,Kidnapping,5298
+Andhra Pradesh,2018,Theft,40474
+Andhra Pradesh,2018,Robbery,1926
+Andhra Pradesh,2018,Burglary,7491
+Andhra Pradesh,2018,Cybercrime,2002
+Andhra Pradesh,2019,Murder,1614
+Andhra Pradesh,2019,Rape,3635
+Andhra Pradesh,2019,Kidnapping,4668
+Andhra Pradesh,2019,Theft,58554
+Andhra Pradesh,2019,Robbery,2868
+Andhra Pradesh,2019,Burglary,11892
+Andhra Pradesh,2019,Cybercrime,3557
+Andhra Pradesh,2020,Murder,2280
+Andhra Pradesh,2020,Rape,3430
+Andhra Pradesh,2020,Kidnapping,4476
+Andhra Pradesh,2020,Theft,54153
+Andhra Pradesh,2020,Robbery,2032
+Andhra Pradesh,2020,Burglary,8883
+Andhra Pradesh,2020,Cybercrime,4308
+Andhra Pradesh,2021,Murder,2186
+Andhra Pradesh,2021,Rape,4561
+Andhra Pradesh,2021,Kidnapping,4296
+Andhra Pradesh,2021,Theft,65403
+Andhra Pradesh,2021,Robbery,2261
+Andhra Pradesh,2021,Burglary,11351
+Andhra Pradesh,2021,Cybercrime,5639
+Andhra Pradesh,2022,Murder,1534
+Andhra Pradesh,2022,Rape,4218
+Andhra Pradesh,2022,Kidnapping,5027
+Andhra Pradesh,2022,Theft,59278
+Andhra Pradesh,2022,Robbery,2344
+Andhra Pradesh,2022,Burglary,9980
+Andhra Pradesh,2022,Cybercrime,7757
+Odisha,2017,Murder,960
+Odisha,2017,Rape,2016
+Odisha,2017,Kidnapping,2356
+Odisha,2017,Theft,23185
+Odisha,2017,Robbery,1455
+Odisha,2017,Burglary,4720
+Odisha,2017,Cybercrime,1466
+Odisha,2018,Murder,1007
+Odisha,2018,Rape,1695
+Odisha,2018,Kidnapping,2732
+Odisha,2018,Theft,40537
+Odisha,2018,Robbery,1770
+Odisha,2018,Burglary,5240
+Odisha,2018,Cybercrime,1607
+Odisha,2019,Murder,1168
+Odisha,2019,Rape,1592
+Odisha,2019,Kidnapping,2850
+Odisha,2019,Theft,31507
+Odisha,2019,Robbery,1421
+Odisha,2019,Burglary,4785
+Odisha,2019,Cybercrime,1563
+Odisha,2020,Murder,762
+Odisha,2020,Rape,1598
+Odisha,2020,Kidnapping,2646
+Odisha,2020,Theft,31647
+Odisha,2020,Robbery,1895
+Odisha,2020,Burglary,6692
+Odisha,2020,Cybercrime,2173
+Odisha,2021,Murder,1145
+Odisha,2021,Rape,1859
+Odisha,2021,Kidnapping,2840
+Odisha,2021,Theft,35551
+Odisha,2021,Robbery,1626
+Odisha,2021,Burglary,5633
+Odisha,2021,Cybercrime,3725
+Odisha,2022,Murder,957
+Odisha,2022,Rape,2068
+Odisha,2022,Kidnapping,4575
+Odisha,2022,Theft,37381
+Odisha,2022,Robbery,1921
+Odisha,2022,Burglary,6283
+Odisha,2022,Cybercrime,4382
+Telangana,2017,Murder,717
+Telangana,2017,Rape,1564
+Telangana,2017,Kidnapping,1935
+Telangana,2017,Theft,28347
+Telangana,2017,Robbery,1294
+Telangana,2017,Burglary,4646
+Telangana,2017,Cybercrime,1053
+Telangana,2018,Murder,885
+Telangana,2018,Rape,1435
+Telangana,2018,Kidnapping,2594
+Telangana,2018,Theft,19986
+Telangana,2018,Robbery,1072
+Telangana,2018,Burglary,3345
+Telangana,2018,Cybercrime,1111
+Telangana,2019,Murder,1040
+Telangana,2019,Rape,1763
+Telangana,2019,Kidnapping,2075
+Telangana,2019,Theft,21528
+Telangana,2019,Robbery,741
+Telangana,2019,Burglary,4262
+Telangana,2019,Cybercrime,2529
+Telangana,2020,Murder,928
+Telangana,2020,Rape,1453
+Telangana,2020,Kidnapping,2542
+Telangana,2020,Theft,21881
+Telangana,2020,Robbery,1133
+Telangana,2020,Burglary,4812
+Telangana,2020,Cybercrime,2197
+Telangana,2021,Murder,1003
+Telangana,2021,Rape,1706
+Telangana,2021,Kidnapping,2687
+Telangana,2021,Theft,25573
+Telangana,2021,Robbery,1390
+Telangana,2021,Burglary,6206
+Telangana,2021,Cybercrime,2434
+Telangana,2022,Murder,800
+Telangana,2022,Rape,2030
+Telangana,2022,Kidnapping,2421
+Telangana,2022,Theft,35888
+Telangana,2022,Robbery,1166
+Telangana,2022,Burglary,6200
+Telangana,2022,Cybercrime,3632
+Kerala,2017,Murder,840
+Kerala,2017,Rape,1400
+Kerala,2017,Kidnapping,2261
+Kerala,2017,Theft,30190
+Kerala,2017,Robbery,956
+Kerala,2017,Burglary,5321
+Kerala,2017,Cybercrime,1115
+Kerala,2018,Murder,1154
+Kerala,2018,Rape,1233
+Kerala,2018,Kidnapping,2354
+Kerala,2018,Theft,23998
+Kerala,2018,Robbery,1170
+Kerala,2018,Burglary,5499
+Kerala,2018,Cybercrime,1489
+Kerala,2019,Murder,1024
+Kerala,2019,Rape,1889
+Kerala,2019,Kidnapping,2992
+Kerala,2019,Theft,29106
+Kerala,2019,Robbery,1613
+Kerala,2019,Burglary,6411
+Kerala,2019,Cybercrime,2050
+Kerala,2020,Murder,1267
+Kerala,2020,Rape,2216
+Kerala,2020,Kidnapping,4315
+Kerala,2020,Theft,36614
+Kerala,2020,Robbery,1518
+Kerala,2020,Burglary,5680
+Kerala,2020,Cybercrime,2096
+Kerala,2021,Murder,1060
+Kerala,2021,Rape,2033
+Kerala,2021,Kidnapping,3447
+Kerala,2021,Theft,42731
+Kerala,2021,Robbery,1755
+Kerala,2021,Burglary,6211
+Kerala,2021,Cybercrime,3543
+Kerala,2022,Murder,1564
+Kerala,2022,Rape,2484
+Kerala,2022,Kidnapping,3460
+Kerala,2022,Theft,48344
+Kerala,2022,Robbery,1963
+Kerala,2022,Burglary,6143
+Kerala,2022,Cybercrime,3877
+Jharkhand,2017,Murder,903
+Jharkhand,2017,Rape,1283
+Jharkhand,2017,Kidnapping,2924
+Jharkhand,2017,Theft,33667
+Jharkhand,2017,Robbery,1152
+Jharkhand,2017,Burglary,5054
+Jharkhand,2017,Cybercrime,834
+Jharkhand,2018,Murder,735
+Jharkhand,2018,Rape,1520
+Jharkhand,2018,Kidnapping,2029
+Jharkhand,2018,Theft,30947
+Jharkhand,2018,Robbery,1608
+Jharkhand,2018,Burglary,3995
+Jharkhand,2018,Cybercrime,1335
+Jharkhand,2019,Murder,901
+Jharkhand,2019,Rape,2015
+Jharkhand,2019,Kidnapping,1976
+Jharkhand,2019,Theft,28740
+Jharkhand,2019,Robbery,1559
+Jharkhand,2019,Burglary,3705
+Jharkhand,2019,Cybercrime,1580
+Jharkhand,2020,Murder,813
+Jharkhand,2020,Rape,1457
+Jharkhand,2020,Kidnapping,2670
+Jharkhand,2020,Theft,28588
+Jharkhand,2020,Robbery,905
+Jharkhand,2020,Burglary,5106
+Jharkhand,2020,Cybercrime,2221
+Jharkhand,2021,Murder,1045
+Jharkhand,2021,Rape,1428
+Jharkhand,2021,Kidnapping,2139
+Jharkhand,2021,Theft,29777
+Jharkhand,2021,Robbery,1319
+Jharkhand,2021,Burglary,5034
+Jharkhand,2021,Cybercrime,2379
+Jharkhand,2022,Murder,932
+Jharkhand,2022,Rape,1338
+Jharkhand,2022,Kidnapping,2428
+Jharkhand,2022,Theft,22083
+Jharkhand,2022,Robbery,1253
+Jharkhand,2022,Burglary,4153
+Jharkhand,2022,Cybercrime,3198
+Assam,2017,Murder,927
+Assam,2017,Rape,2298
+Assam,2017,Kidnapping,2595
+Assam,2017,Theft,32504
+Assam,2017,Robbery,1443
+Assam,2017,Burglary,5053
+Assam,2017,Cybercrime,1488
+Assam,2018,Murder,978
+Assam,2018,Rape,1811
+Assam,2018,Kidnapping,3544
+Assam,2018,Theft,28836
+Assam,2018,Robbery,1006
+Assam,2018,Burglary,7358
+Assam,2018,Cybercrime,2571
+Assam,2019,Murder,1039
+Assam,2019,Rape,1501
+Assam,2019,Kidnapping,2874
+Assam,2019,Theft,33647
+Assam,2019,Robbery,1463
+Assam,2019,Burglary,5095
+Assam,2019,Cybercrime,2420
+Assam,2020,Murder,1244
+Assam,2020,Rape,1671
+Assam,2020,Kidnapping,3484
+Assam,2020,Theft,49796
+Assam,2020,Robbery,1610
+Assam,2020,Burglary,5965
+Assam,2020,Cybercrime,2747
+Assam,2021,Murder,1314
+Assam,2021,Rape,1681
+Assam,2021,Kidnapping,3350
+Assam,2021,Theft,35967
+Assam,2021,Robbery,2156
+Assam,2021,Burglary,6369
+Assam,2021,Cybercrime,4559
+Assam,2022,Murder,1058
+Assam,2022,Rape,2480
+Assam,2022,Kidnapping,3573
+Assam,2022,Theft,34883
+Assam,2022,Robbery,1749
+Assam,2022,Burglary,8171
+Assam,2022,Cybercrime,4278
+Punjab,2017,Murder,267
+Punjab,2017,Rape,528
+Punjab,2017,Kidnapping,824
+Punjab,2017,Theft,7532
+Punjab,2017,Robbery,327
+Punjab,2017,Burglary,1793
+Punjab,2017,Cybercrime,385
+Punjab,2018,Murder,215
+Punjab,2018,Rape,645
+Punjab,2018,Kidnapping,896
+Punjab,2018,Theft,9015
+Punjab,2018,Robbery,353
+Punjab,2018,Burglary,1950
+Punjab,2018,Cybercrime,556
+Punjab,2019,Murder,465
+Punjab,2019,Rape,630
+Punjab,2019,Kidnapping,940
+Punjab,2019,Theft,10095
+Punjab,2019,Robbery,501
+Punjab,2019,Burglary,1949
+Punjab,2019,Cybercrime,805
+Punjab,2020,Murder,310
+Punjab,2020,Rape,572
+Punjab,2020,Kidnapping,852
+Punjab,2020,Theft,12021
+Punjab,2020,Robbery,573
+Punjab,2020,Burglary,1709
+Punjab,2020,Cybercrime,792
+Punjab,2021,Murder,363
+Punjab,2021,Rape,607
+Punjab,2021,Kidnapping,1089
+Punjab,2021,Theft,7857
+Punjab,2021,Robbery,417
+Punjab,2021,Burglary,1679
+Punjab,2021,Cybercrime,754
+Punjab,2022,Murder,309
+Punjab,2022,Rape,566
+Punjab,2022,Kidnapping,945
+Punjab,2022,Theft,13425
+Punjab,2022,Robbery,469
+Punjab,2022,Burglary,1669
+Punjab,2022,Cybercrime,1339
+Chhattisgarh,2017,Murder,843
+Chhattisgarh,2017,Rape,1910
+Chhattisgarh,2017,Kidnapping,2549
+Chhattisgarh,2017,Theft,33880
+Chhattisgarh,2017,Robbery,1315
+Chhattisgarh,2017,Burglary,5855
+Chhattisgarh,2017,Cybercrime,1128
+Chhattisgarh,2018,Murder,957
+Chhattisgarh,2018,Rape,1690
+Chhattisgarh,2018,Kidnapping,2180
+Chhattisgarh,2018,Theft,24140
+Chhattisgarh,2018,Robbery,1450
+Chhattisgarh,2018,Burglary,4964
+Chhattisgarh,2018,Cybercrime,1430
+Chhattisgarh,2019,Murder,939
+Chhattisgarh,2019,Rape,2051
+Chhattisgarh,2019,Kidnapping,1845
+Chhattisgarh,2019,Theft,24206
+Chhattisgarh,2019,Robbery,1131
+Chhattisgarh,2019,Burglary,6467
+Chhattisgarh,2019,Cybercrime,2200
+Chhattisgarh,2020,Murder,1061
+Chhattisgarh,2020,Rape,1449
+Chhattisgarh,2020,Kidnapping,2180
+Chhattisgarh,2020,Theft,32169
+Chhattisgarh,2020,Robbery,1300
+Chhattisgarh,2020,Burglary,5599
+Chhattisgarh,2020,Cybercrime,2593
+Chhattisgarh,2021,Murder,978
+Chhattisgarh,2021,Rape,1747
+Chhattisgarh,2021,Kidnapping,2876
+Chhattisgarh,2021,Theft,33703
+Chhattisgarh,2021,Robbery,1004
+Chhattisgarh,2021,Burglary,3654
+Chhattisgarh,2021,Cybercrime,3921
+Chhattisgarh,2022,Murder,1113
+Chhattisgarh,2022,Rape,1453
+Chhattisgarh,2022,Kidnapping,1922
+Chhattisgarh,2022,Theft,30087
+Chhattisgarh,2022,Robbery,1461
+Chhattisgarh,2022,Burglary,6654
+Chhattisgarh,2022,Cybercrime,4612
+Haryana,2017,Murder,509
+Haryana,2017,Rape,883
+Haryana,2017,Kidnapping,1189
+Haryana,2017,Theft,21970
+Haryana,2017,Robbery,905
+Haryana,2017,Burglary,3284
+Haryana,2017,Cybercrime,603
+Haryana,2018,Murder,575
+Haryana,2018,Rape,1012
+Haryana,2018,Kidnapping,1474
+Haryana,2018,Theft,19412
+Haryana,2018,Robbery,759
+Haryana,2018,Burglary,3083
+Haryana,2018,Cybercrime,964
+Haryana,2019,Murder,530
+Haryana,2019,Rape,701
+Haryana,2019,Kidnapping,1391
+Haryana,2019,Theft,14748
+Haryana,2019,Robbery,567
+Haryana,2019,Burglary,3537
+Haryana,2019,Cybercrime,1436
+Haryana,2020,Murder,615
+Haryana,2020,Rape,948
+Haryana,2020,Kidnapping,1676
+Haryana,2020,Theft,15997
+Haryana,2020,Robbery,705
+Haryana,2020,Burglary,2323
+Haryana,2020,Cybercrime,1488
+Haryana,2021,Murder,504
+Haryana,2021,Rape,748
+Haryana,2021,Kidnapping,1353
+Haryana,2021,Theft,15717
+Haryana,2021,Robbery,893
+Haryana,2021,Burglary,3118
+Haryana,2021,Cybercrime,1776
+Haryana,2022,Murder,517
+Haryana,2022,Rape,911
+Haryana,2022,Kidnapping,1317
+Haryana,2022,Theft,13469
+Haryana,2022,Robbery,664
+Haryana,2022,Burglary,2428
+Haryana,2022,Cybercrime,1859
+Delhi,2017,Murder,382
+Delhi,2017,Rape,892
+Delhi,2017,Kidnapping,1582
+Delhi,2017,Theft,18638
+Delhi,2017,Robbery,795
+Delhi,2017,Burglary,2742
+Delhi,2017,Cybercrime,600
+Delhi,2018,Murder,445
+Delhi,2018,Rape,1003
+Delhi,2018,Kidnapping,1512
+Delhi,2018,Theft,20214
+Delhi,2018,Robbery,842
+Delhi,2018,Burglary,2801
+Delhi,2018,Cybercrime,715
+Delhi,2019,Murder,523
+Delhi,2019,Rape,1031
+Delhi,2019,Kidnapping,1452
+Delhi,2019,Theft,16016
+Delhi,2019,Robbery,777
+Delhi,2019,Burglary,2776
+Delhi,2019,Cybercrime,992
+Delhi,2020,Murder,603
+Delhi,2020,Rape,985
+Delhi,2020,Kidnapping,1628
+Delhi,2020,Theft,19071
+Delhi,2020,Robbery,661
+Delhi,2020,Burglary,2920
+Delhi,2020,Cybercrime,1711
+Delhi,2021,Murder,507
+Delhi,2021,Rape,798
+Delhi,2021,Kidnapping,1244
+Delhi,2021,Theft,19270
+Delhi,2021,Robbery,826
+Delhi,2021,Burglary,3231
+Delhi,2021,Cybercrime,2094
+Delhi,2022,Murder,423
+Delhi,2022,Rape,1219
+Delhi,2022,Kidnapping,2178
+Delhi,2022,Theft,16979
+Delhi,2022,Robbery,814
+Delhi,2022,Burglary,3079
+Delhi,2022,Cybercrime,1930
+Jammu and Kashmir,2017,Murder,336
+Jammu and Kashmir,2017,Rape,441
+Jammu and Kashmir,2017,Kidnapping,926
+Jammu and Kashmir,2017,Theft,8159
+Jammu and Kashmir,2017,Robbery,452
+Jammu and Kashmir,2017,Burglary,1372
+Jammu and Kashmir,2017,Cybercrime,355
+Jammu and Kashmir,2018,Murder,294
+Jammu and Kashmir,2018,Rape,814
+Jammu and Kashmir,2018,Kidnapping,862
+Jammu and Kashmir,2018,Theft,7956
+Jammu and Kashmir,2018,Robbery,438
+Jammu and Kashmir,2018,Burglary,1436
+Jammu and Kashmir,2018,Cybercrime,409
+Jammu and Kashmir,2019,Murder,347
+Jammu and Kashmir,2019,Rape,554
+Jammu and Kashmir,2019,Kidnapping,862
+Jammu and Kashmir,2019,Theft,9663
+Jammu and Kashmir,2019,Robbery,435
+Jammu and Kashmir,2019,Burglary,1762
+Jammu and Kashmir,2019,Cybercrime,416
+Jammu and Kashmir,2020,Murder,365
+Jammu and Kashmir,2020,Rape,518
+Jammu and Kashmir,2020,Kidnapping,726
+Jammu and Kashmir,2020,Theft,10419
+Jammu and Kashmir,2020,Robbery,456
+Jammu and Kashmir,2020,Burglary,1624
+Jammu and Kashmir,2020,Cybercrime,798
+Jammu and Kashmir,2021,Murder,294
+Jammu and Kashmir,2021,Rape,616
+Jammu and Kashmir,2021,Kidnapping,900
+Jammu and Kashmir,2021,Theft,11377
+Jammu and Kashmir,2021,Robbery,512
+Jammu and Kashmir,2021,Burglary,1688
+Jammu and Kashmir,2021,Cybercrime,993
+Jammu and Kashmir,2022,Murder,396
+Jammu and Kashmir,2022,Rape,537
+Jammu and Kashmir,2022,Kidnapping,798
+Jammu and Kashmir,2022,Theft,12465
+Jammu and Kashmir,2022,Robbery,518
+Jammu and Kashmir,2022,Burglary,2108
+Jammu and Kashmir,2022,Cybercrime,1122
+Uttarakhand,2017,Murder,224
+Uttarakhand,2017,Rape,403
+Uttarakhand,2017,Kidnapping,612
+Uttarakhand,2017,Theft,8778
+Uttarakhand,2017,Robbery,434
+Uttarakhand,2017,Burglary,1351
+Uttarakhand,2017,Cybercrime,248
+Uttarakhand,2018,Murder,219
+Uttarakhand,2018,Rape,454
+Uttarakhand,2018,Kidnapping,709
+Uttarakhand,2018,Theft,8465
+Uttarakhand,2018,Robbery,388
+Uttarakhand,2018,Burglary,1472
+Uttarakhand,2018,Cybercrime,533
+Uttarakhand,2019,Murder,274
+Uttarakhand,2019,Rape,484
+Uttarakhand,2019,Kidnapping,887
+Uttarakhand,2019,Theft,7652
+Uttarakhand,2019,Robbery,438
+Uttarakhand,2019,Burglary,1677
+Uttarakhand,2019,Cybercrime,564
+Uttarakhand,2020,Murder,411
+Uttarakhand,2020,Rape,537
+Uttarakhand,2020,Kidnapping,1204
+Uttarakhand,2020,Theft,9972
+Uttarakhand,2020,Robbery,365
+Uttarakhand,2020,Burglary,1787
+Uttarakhand,2020,Cybercrime,621
+Uttarakhand,2021,Murder,310
+Uttarakhand,2021,Rape,670
+Uttarakhand,2021,Kidnapping,1029
+Uttarakhand,2021,Theft,10059
+Uttarakhand,2021,Robbery,549
+Uttarakhand,2021,Burglary,2252
+Uttarakhand,2021,Cybercrime,1144
+Uttarakhand,2022,Murder,402
+Uttarakhand,2022,Rape,829
+Uttarakhand,2022,Kidnapping,764
+Uttarakhand,2022,Theft,11272
+Uttarakhand,2022,Robbery,445
+Uttarakhand,2022,Burglary,2063
+Uttarakhand,2022,Cybercrime,1071
+Himachal Pradesh,2017,Murder,148
+Himachal Pradesh,2017,Rape,293
+Himachal Pradesh,2017,Kidnapping,399
+Himachal Pradesh,2017,Theft,4870
+Himachal Pradesh,2017,Robbery,207
+Himachal Pradesh,2017,Burglary,883
+Himachal Pradesh,2017,Cybercrime,246
+Himachal Pradesh,2018,Murder,215
+Himachal Pradesh,2018,Rape,319
+Himachal Pradesh,2018,Kidnapping,500
+Himachal Pradesh,2018,Theft,4490
+Himachal Pradesh,2018,Robbery,226
+Himachal Pradesh,2018,Burglary,1053
+Himachal Pradesh,2018,Cybercrime,297
+Himachal Pradesh,2019,Murder,192
+Himachal Pradesh,2019,Rape,386
+Himachal Pradesh,2019,Kidnapping,546
+Himachal Pradesh,2019,Theft,7082
+Himachal Pradesh,2019,Robbery,265
+Himachal Pradesh,2019,Burglary,961
+Himachal Pradesh,2019,Cybercrime,347
+Himachal Pradesh,2020,Murder,133
+Himachal Pradesh,2020,Rape,397
+Himachal Pradesh,2020,Kidnapping,325
+Himachal Pradesh,2020,Theft,5063
+Himachal Pradesh,2020,Robbery,301
+Himachal Pradesh,2020,Burglary,1207
+Himachal Pradesh,2020,Cybercrime,351
+Himachal Pradesh,2021,Murder,205
+Himachal Pradesh,2021,Rape,510
+Himachal Pradesh,2021,Kidnapping,579
+Himachal Pradesh,2021,Theft,10174
+Himachal Pradesh,2021,Robbery,311
+Himachal Pradesh,2021,Burglary,1325
+Himachal Pradesh,2021,Cybercrime,673
+Himachal Pradesh,2022,Murder,258
+Himachal Pradesh,2022,Rape,396
+Himachal Pradesh,2022,Kidnapping,679
+Himachal Pradesh,2022,Theft,8013
+Himachal Pradesh,2022,Robbery,281
+Himachal Pradesh,2022,Burglary,1329
+Himachal Pradesh,2022,Cybercrime,598
+Tripura,2017,Murder,127
+Tripura,2017,Rape,237
+Tripura,2017,Kidnapping,374
+Tripura,2017,Theft,4626
+Tripura,2017,Robbery,156
+Tripura,2017,Burglary,618
+Tripura,2017,Cybercrime,213
+Tripura,2018,Murder,129
+Tripura,2018,Rape,201
+Tripura,2018,Kidnapping,399
+Tripura,2018,Theft,4673
+Tripura,2018,Robbery,148
+Tripura,2018,Burglary,773
+Tripura,2018,Cybercrime,255
+Tripura,2019,Murder,150
+Tripura,2019,Rape,283
+Tripura,2019,Kidnapping,313
+Tripura,2019,Theft,4735
+Tripura,2019,Robbery,185
+Tripura,2019,Burglary,718
+Tripura,2019,Cybercrime,330
+Tripura,2020,Murder,183
+Tripura,2020,Rape,348
+Tripura,2020,Kidnapping,486
+Tripura,2020,Theft,4581
+Tripura,2020,Robbery,210
+Tripura,2020,Burglary,896
+Tripura,2020,Cybercrime,373
+Tripura,2021,Murder,154
+Tripura,2021,Rape,311
+Tripura,2021,Kidnapping,409
+Tripura,2021,Theft,4315
+Tripura,2021,Robbery,194
+Tripura,2021,Burglary,908
+Tripura,2021,Cybercrime,463
+Tripura,2022,Murder,165
+Tripura,2022,Rape,314
+Tripura,2022,Kidnapping,403
+Tripura,2022,Theft,5574
+Tripura,2022,Robbery,226
+Tripura,2022,Burglary,709
+Tripura,2022,Cybercrime,727
+Meghalaya,2017,Murder,48
+Meghalaya,2017,Rape,88
+Meghalaya,2017,Kidnapping,156
+Meghalaya,2017,Theft,1728
+Meghalaya,2017,Robbery,73
+Meghalaya,2017,Burglary,339
+Meghalaya,2017,Cybercrime,81
+Meghalaya,2018,Murder,57
+Meghalaya,2018,Rape,106
+Meghalaya,2018,Kidnapping,163
+Meghalaya,2018,Theft,1267
+Meghalaya,2018,Robbery,71
+Meghalaya,2018,Burglary,215
+Meghalaya,2018,Cybercrime,98
+Meghalaya,2019,Murder,53
+Meghalaya,2019,Rape,112
+Meghalaya,2019,Kidnapping,172
+Meghalaya,2019,Theft,1730
+Meghalaya,2019,Robbery,67
+Meghalaya,2019,Burglary,309
+Meghalaya,2019,Cybercrime,114
+Meghalaya,2020,Murder,51
+Meghalaya,2020,Rape,107
+Meghalaya,2020,Kidnapping,128
+Meghalaya,2020,Theft,1827
+Meghalaya,2020,Robbery,77
+Meghalaya,2020,Burglary,241
+Meghalaya,2020,Cybercrime,181
+Meghalaya,2021,Murder,55
+Meghalaya,2021,Rape,91
+Meghalaya,2021,Kidnapping,120
+Meghalaya,2021,Theft,1374
+Meghalaya,2021,Robbery,62
+Meghalaya,2021,Burglary,291
+Meghalaya,2021,Cybercrime,171
+Meghalaya,2022,Murder,51
+Meghalaya,2022,Rape,72
+Meghalaya,2022,Kidnapping,125
+Meghalaya,2022,Theft,1534
+Meghalaya,2022,Robbery,93
+Meghalaya,2022,Burglary,210
+Meghalaya,2022,Cybercrime,312
+Manipur,2017,Murder,75
+Manipur,2017,Rape,142
+Manipur,2017,Kidnapping,195
+Manipur,2017,Theft,2901
+Manipur,2017,Robbery,93
+Manipur,2017,Burglary,474
+Manipur,2017,Cybercrime,91
+Manipur,2018,Murder,76
+Manipur,2018,Rape,119
+Manipur,2018,Kidnapping,225
+Manipur,2018,Theft,3039
+Manipur,2018,Robbery,104
+Manipur,2018,Burglary,407
+Manipur,2018,Cybercrime,107
+Manipur,2019,Murder,78
+Manipur,2019,Rape,115
+Manipur,2019,Kidnapping,192
+Manipur,2019,Theft,2655
+Manipur,2019,Robbery,134
+Manipur,2019,Burglary,671
+Manipur,2019,Cybercrime,147
+Manipur,2020,Murder,105
+Manipur,2020,Rape,160
+Manipur,2020,Kidnapping,226
+Manipur,2020,Theft,2872
+Manipur,2020,Robbery,116
+Manipur,2020,Burglary,469
+Manipur,2020,Cybercrime,190
+Manipur,2021,Murder,72
+Manipur,2021,Rape,128
+Manipur,2021,Kidnapping,267
+Manipur,2021,Theft,2709
+Manipur,2021,Robbery,111
+Manipur,2021,Burglary,485
+Manipur,2021,Cybercrime,288
+Manipur,2022,Murder,96
+Manipur,2022,Rape,153
+Manipur,2022,Kidnapping,305
+Manipur,2022,Theft,3753
+Manipur,2022,Robbery,137
+Manipur,2022,Burglary,588
+Manipur,2022,Cybercrime,390
+Nagaland,2017,Murder,86
+Nagaland,2017,Rape,154
+Nagaland,2017,Kidnapping,182
+Nagaland,2017,Theft,2778
+Nagaland,2017,Robbery,87
+Nagaland,2017,Burglary,381
+Nagaland,2017,Cybercrime,130
+Nagaland,2018,Murder,94
+Nagaland,2018,Rape,189
+Nagaland,2018,Kidnapping,218
+Nagaland,2018,Theft,2224
+Nagaland,2018,Robbery,109
+Nagaland,2018,Burglary,460
+Nagaland,2018,Cybercrime,137
+Nagaland,2019,Murder,104
+Nagaland,2019,Rape,151
+Nagaland,2019,Kidnapping,253
+Nagaland,2019,Theft,2409
+Nagaland,2019,Robbery,128
+Nagaland,2019,Burglary,479
+Nagaland,2019,Cybercrime,153
+Nagaland,2020,Murder,90
+Nagaland,2020,Rape,164
+Nagaland,2020,Kidnapping,243
+Nagaland,2020,Theft,3853
+Nagaland,2020,Robbery,125
+Nagaland,2020,Burglary,488
+Nagaland,2020,Cybercrime,158
+Nagaland,2021,Murder,86
+Nagaland,2021,Rape,172
+Nagaland,2021,Kidnapping,241
+Nagaland,2021,Theft,3842
+Nagaland,2021,Robbery,131
+Nagaland,2021,Burglary,649
+Nagaland,2021,Cybercrime,277
+Nagaland,2022,Murder,104
+Nagaland,2022,Rape,186
+Nagaland,2022,Kidnapping,283
+Nagaland,2022,Theft,4272
+Nagaland,2022,Robbery,100
+Nagaland,2022,Burglary,419
+Nagaland,2022,Cybercrime,320
+Goa,2017,Murder,38
+Goa,2017,Rape,61
+Goa,2017,Kidnapping,113
+Goa,2017,Theft,1325
+Goa,2017,Robbery,50
+Goa,2017,Burglary,225
+Goa,2017,Cybercrime,51
+Goa,2018,Murder,35
+Goa,2018,Rape,76
+Goa,2018,Kidnapping,105
+Goa,2018,Theft,1204
+Goa,2018,Robbery,64
+Goa,2018,Burglary,143
+Goa,2018,Cybercrime,50
+Goa,2019,Murder,34
+Goa,2019,Rape,69
+Goa,2019,Kidnapping,105
+Goa,2019,Theft,1018
+Goa,2019,Robbery,47
+Goa,2019,Burglary,192
+Goa,2019,Cybercrime,113
+Goa,2020,Murder,56
+Goa,2020,Rape,73
+Goa,2020,Kidnapping,110
+Goa,2020,Theft,1139
+Goa,2020,Robbery,44
+Goa,2020,Burglary,228
+Goa,2020,Cybercrime,85
+Goa,2021,Murder,45
+Goa,2021,Rape,64
+Goa,2021,Kidnapping,110
+Goa,2021,Theft,1467
+Goa,2021,Robbery,65
+Goa,2021,Burglary,262
+Goa,2021,Cybercrime,102
+Goa,2022,Murder,54
+Goa,2022,Rape,77
+Goa,2022,Kidnapping,143
+Goa,2022,Theft,1518
+Goa,2022,Robbery,53
+Goa,2022,Burglary,249
+Goa,2022,Cybercrime,166
+Arunachal Pradesh,2017,Murder,55
+Arunachal Pradesh,2017,Rape,92
+Arunachal Pradesh,2017,Kidnapping,114
+Arunachal Pradesh,2017,Theft,1552
+Arunachal Pradesh,2017,Robbery,79
+Arunachal Pradesh,2017,Burglary,319
+Arunachal Pradesh,2017,Cybercrime,49
+Arunachal Pradesh,2018,Murder,39
+Arunachal Pradesh,2018,Rape,102
+Arunachal Pradesh,2018,Kidnapping,104
+Arunachal Pradesh,2018,Theft,1168
+Arunachal Pradesh,2018,Robbery,57
+Arunachal Pradesh,2018,Burglary,260
+Arunachal Pradesh,2018,Cybercrime,74
+Arunachal Pradesh,2019,Murder,42
+Arunachal Pradesh,2019,Rape,75
+Arunachal Pradesh,2019,Kidnapping,113
+Arunachal Pradesh,2019,Theft,1281
+Arunachal Pradesh,2019,Robbery,88
+Arunachal Pradesh,2019,Burglary,262
+Arunachal Pradesh,2019,Cybercrime,109
+Arunachal Pradesh,2020,Murder,44
+Arunachal Pradesh,2020,Rape,83
+Arunachal Pradesh,2020,Kidnapping,116
+Arunachal Pradesh,2020,Theft,1008
+Arunachal Pradesh,2020,Robbery,52
+Arunachal Pradesh,2020,Burglary,196
+Arunachal Pradesh,2020,Cybercrime,86
+Arunachal Pradesh,2021,Murder,40
+Arunachal Pradesh,2021,Rape,107
+Arunachal Pradesh,2021,Kidnapping,131
+Arunachal Pradesh,2021,Theft,1869
+Arunachal Pradesh,2021,Robbery,70
+Arunachal Pradesh,2021,Burglary,297
+Arunachal Pradesh,2021,Cybercrime,133
+Arunachal Pradesh,2022,Murder,54
+Arunachal Pradesh,2022,Rape,101
+Arunachal Pradesh,2022,Kidnapping,124
+Arunachal Pradesh,2022,Theft,1720
+Arunachal Pradesh,2022,Robbery,74
+Arunachal Pradesh,2022,Burglary,250
+Arunachal Pradesh,2022,Cybercrime,163
+Puducherry,2017,Murder,17
+Puducherry,2017,Rape,27
+Puducherry,2017,Kidnapping,46
+Puducherry,2017,Theft,577
+Puducherry,2017,Robbery,25
+Puducherry,2017,Burglary,115
+Puducherry,2017,Cybercrime,27
+Puducherry,2018,Murder,15
+Puducherry,2018,Rape,40
+Puducherry,2018,Kidnapping,43
+Puducherry,2018,Theft,642
+Puducherry,2018,Robbery,24
+Puducherry,2018,Burglary,88
+Puducherry,2018,Cybercrime,22
+Puducherry,2019,Murder,17
+Puducherry,2019,Rape,26
+Puducherry,2019,Kidnapping,56
+Puducherry,2019,Theft,713
+Puducherry,2019,Robbery,22
+Puducherry,2019,Burglary,102
+Puducherry,2019,Cybercrime,33
+Puducherry,2020,Murder,17
+Puducherry,2020,Rape,38
+Puducherry,2020,Kidnapping,50
+Puducherry,2020,Theft,764
+Puducherry,2020,Robbery,23
+Puducherry,2020,Burglary,117
+Puducherry,2020,Cybercrime,47
+Puducherry,2021,Murder,22
+Puducherry,2021,Rape,33
+Puducherry,2021,Kidnapping,52
+Puducherry,2021,Theft,599
+Puducherry,2021,Robbery,23
+Puducherry,2021,Burglary,115
+Puducherry,2021,Cybercrime,64
+Puducherry,2022,Murder,22
+Puducherry,2022,Rape,45
+Puducherry,2022,Kidnapping,67
+Puducherry,2022,Theft,597
+Puducherry,2022,Robbery,29
+Puducherry,2022,Burglary,99
+Puducherry,2022,Cybercrime,74
+Mizoram,2017,Murder,21
+Mizoram,2017,Rape,35
+Mizoram,2017,Kidnapping,65
+Mizoram,2017,Theft,456
+Mizoram,2017,Robbery,20
+Mizoram,2017,Burglary,122
+Mizoram,2017,Cybercrime,27
+Mizoram,2018,Murder,23
+Mizoram,2018,Rape,32
+Mizoram,2018,Kidnapping,59
+Mizoram,2018,Theft,936
+Mizoram,2018,Robbery,34
+Mizoram,2018,Burglary,122
+Mizoram,2018,Cybercrime,32
+Mizoram,2019,Murder,23
+Mizoram,2019,Rape,32
+Mizoram,2019,Kidnapping,68
+Mizoram,2019,Theft,864
+Mizoram,2019,Robbery,26
+Mizoram,2019,Burglary,118
+Mizoram,2019,Cybercrime,36
+Mizoram,2020,Murder,23
+Mizoram,2020,Rape,48
+Mizoram,2020,Kidnapping,52
+Mizoram,2020,Theft,916
+Mizoram,2020,Robbery,40
+Mizoram,2020,Burglary,138
+Mizoram,2020,Cybercrime,38
+Mizoram,2021,Murder,25
+Mizoram,2021,Rape,63
+Mizoram,2021,Kidnapping,52
+Mizoram,2021,Theft,871
+Mizoram,2021,Robbery,33
+Mizoram,2021,Burglary,177
+Mizoram,2021,Cybercrime,63
+Mizoram,2022,Murder,34
+Mizoram,2022,Rape,63
+Mizoram,2022,Kidnapping,114
+Mizoram,2022,Theft,977
+Mizoram,2022,Robbery,46
+Mizoram,2022,Burglary,138
+Mizoram,2022,Cybercrime,105
+Chandigarh,2017,Murder,18
+Chandigarh,2017,Rape,27
+Chandigarh,2017,Kidnapping,52
+Chandigarh,2017,Theft,679
+Chandigarh,2017,Robbery,26
+Chandigarh,2017,Burglary,79
+Chandigarh,2017,Cybercrime,25
+Chandigarh,2018,Murder,21
+Chandigarh,2018,Rape,26
+Chandigarh,2018,Kidnapping,43
+Chandigarh,2018,Theft,676
+Chandigarh,2018,Robbery,26
+Chandigarh,2018,Burglary,108
+Chandigarh,2018,Cybercrime,42
+Chandigarh,2019,Murder,20
+Chandigarh,2019,Rape,38
+Chandigarh,2019,Kidnapping,77
+Chandigarh,2019,Theft,580
+Chandigarh,2019,Robbery,23
+Chandigarh,2019,Burglary,109
+Chandigarh,2019,Cybercrime,43
+Chandigarh,2020,Murder,18
+Chandigarh,2020,Rape,30
+Chandigarh,2020,Kidnapping,73
+Chandigarh,2020,Theft,635
+Chandigarh,2020,Robbery,23
+Chandigarh,2020,Burglary,119
+Chandigarh,2020,Cybercrime,50
+Chandigarh,2021,Murder,18
+Chandigarh,2021,Rape,38
+Chandigarh,2021,Kidnapping,43
+Chandigarh,2021,Theft,643
+Chandigarh,2021,Robbery,35
+Chandigarh,2021,Burglary,112
+Chandigarh,2021,Cybercrime,61
+Chandigarh,2022,Murder,18
+Chandigarh,2022,Rape,33
+Chandigarh,2022,Kidnapping,51
+Chandigarh,2022,Theft,582
+Chandigarh,2022,Robbery,30
+Chandigarh,2022,Burglary,81
+Chandigarh,2022,Cybercrime,93
+Sikkim,2017,Murder,10
+Sikkim,2017,Rape,27
+Sikkim,2017,Kidnapping,39
+Sikkim,2017,Theft,439
+Sikkim,2017,Robbery,13
+Sikkim,2017,Burglary,74
+Sikkim,2017,Cybercrime,17
+Sikkim,2018,Murder,10
+Sikkim,2018,Rape,23
+Sikkim,2018,Kidnapping,36
+Sikkim,2018,Theft,433
+Sikkim,2018,Robbery,18
+Sikkim,2018,Burglary,71
+Sikkim,2018,Cybercrime,26
+Sikkim,2019,Murder,16
+Sikkim,2019,Rape,16
+Sikkim,2019,Kidnapping,34
+Sikkim,2019,Theft,407
+Sikkim,2019,Robbery,14
+Sikkim,2019,Burglary,73
+Sikkim,2019,Cybercrime,31
+Sikkim,2020,Murder,12
+Sikkim,2020,Rape,26
+Sikkim,2020,Kidnapping,33
+Sikkim,2020,Theft,395
+Sikkim,2020,Robbery,23
+Sikkim,2020,Burglary,69
+Sikkim,2020,Cybercrime,35
+Sikkim,2021,Murder,11
+Sikkim,2021,Rape,35
+Sikkim,2021,Kidnapping,43
+Sikkim,2021,Theft,446
+Sikkim,2021,Robbery,21
+Sikkim,2021,Burglary,64
+Sikkim,2021,Cybercrime,50
+Sikkim,2022,Murder,14
+Sikkim,2022,Rape,27
+Sikkim,2022,Kidnapping,38
+Sikkim,2022,Theft,440
+Sikkim,2022,Robbery,23
+Sikkim,2022,Burglary,85
+Sikkim,2022,Cybercrime,58

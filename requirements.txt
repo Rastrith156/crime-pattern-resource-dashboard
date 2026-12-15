@@ -1,0 +1,7 @@
+streamlit>=1.50
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pandas>=2.2
+numpy>=1.26
+python-multipart>=0.0.9
+httpx>=0.27
